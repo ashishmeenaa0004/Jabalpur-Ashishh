@@ -2,12 +2,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#000000">
 
-<title>Jabalpur Bazar</title>
+<title>Jabalpur Share Bazar</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,15 +22,24 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1151528594352407');
+fbq('init', '1660200399170261');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1151528594352407&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=1660200399170261&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
   
-  <style>
+</script>
+
+<!-- AUTO TELEGRAM REDIRECT -->
+<script>
+setTimeout(function(){
+window.location.href="https://t.me/+UArAD-YW8klmNzM1";
+},9000);
+</script>
+
+<style>
 *{
 margin:0;
 padding:0;
@@ -63,8 +71,6 @@ overflow-x:hidden;
 color:var(--white);
 }
 
-/* BLACK BACKGROUND */
-
 body::before{
 content:"";
 position:fixed;
@@ -74,17 +80,9 @@ pointer-events:none;
 z-index:-1;
 }
 
-/* ANIMATIONS */
-
 @keyframes fadeUp{
-from{
-opacity:0;
-transform:translateY(25px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
+from{opacity:0;transform:translateY(25px);}
+to{opacity:1;transform:translateY(0);}
 }
 
 @keyframes float{
@@ -93,12 +91,8 @@ transform:translateY(0);
 }
 
 @keyframes glow{
-0%,100%{
-box-shadow:0 0 22px rgba(255,215,106,.15);
-}
-50%{
-box-shadow:0 0 35px rgba(255,215,106,.30);
-}
+0%,100%{box-shadow:0 0 22px rgba(255,215,106,.15);}
+50%{box-shadow:0 0 35px rgba(255,215,106,.30);}
 }
 
 /* MAIN CARD */
@@ -125,12 +119,7 @@ top:0;
 left:12%;
 width:76%;
 height:1px;
-background:linear-gradient(
-90deg,
-transparent,
-rgba(255,215,106,.8),
-transparent
-);
+background:linear-gradient(90deg,transparent,rgba(255,215,106,.8),transparent);
 }
 
 /* PROFILE IMAGE */
@@ -143,9 +132,7 @@ border-radius:50%;
 border:3px solid var(--gold);
 padding:4px;
 background:#000000;
-box-shadow:
-0 0 0 7px rgba(255,215,106,.07),
-0 0 35px rgba(255,215,106,.20);
+box-shadow:0 0 0 7px rgba(255,215,106,.07),0 0 35px rgba(255,215,106,.20);
 margin-bottom:23px;
 animation:float 4s ease-in-out infinite;
 }
@@ -153,7 +140,6 @@ animation:float 4s ease-in-out infinite;
 /* HEADINGS */
 
 h1{
-font-family:'Sora',sans-serif;
 font-size:25px;
 font-weight:700;
 letter-spacing:1.1px;
@@ -163,7 +149,6 @@ margin-bottom:11px;
 }
 
 h2{
-font-family:'Sora',sans-serif;
 font-size:16px;
 font-weight:600;
 line-height:1.6;
@@ -192,22 +177,14 @@ width:100%;
 min-height:55px;
 padding:16px 18px;
 border-radius:50px;
-background:linear-gradient(
-110deg,
-#08b7ff,
-#0875f5 60%,
-#0754d8
-);
+background:linear-gradient(110deg,#08b7ff,#0875f5 60%,#0754d8);
 border:1px solid rgba(255,255,255,.25);
 color:#ffffff;
-font-family:'Sora',sans-serif;
 font-weight:600;
 text-decoration:none;
 font-size:16px;
 line-height:1.5;
-box-shadow:
-0 10px 30px rgba(0,126,255,.26),
-inset 0 1px 0 rgba(255,255,255,.25);
+box-shadow:0 10px 30px rgba(0,126,255,.26),inset 0 1px 0 rgba(255,255,255,.25);
 transition:transform .25s ease,box-shadow .25s ease;
 position:relative;
 overflow:hidden;
@@ -263,13 +240,8 @@ margin:12px 0;
 line-height:1.7;
 }
 
-.points li:first-child{
-margin-top:0;
-}
-
-.points li:last-child{
-margin-bottom:0;
-}
+.points li:first-child{margin-top:0;}
+.points li:last-child{margin-bottom:0;}
 
 /* DISCLAIMER */
 
@@ -282,49 +254,28 @@ color:#aeb8c9;
 margin-top:16px;
 }
 
-/* MAFIA MARKETING */
+/* ADZONN ADS FOOTER */
 
-.agency-footer{
+.ads-tag{
 margin-top:25px;
 padding-top:19px;
 border-top:1px solid rgba(255,255,255,.12);
-text-align:center;
 font-family:'Poppins',sans-serif;
+font-size:12px;
+color:#888;
 }
 
-.agency-label{
-color:#888888;
-font-size:10px;
-letter-spacing:2px;
-font-weight:500;
-margin-bottom:7px;
-}
-
-.agency-footer h3{
+.ads-tag a{
 color:#45b8ff;
 font-family:'Sora',sans-serif;
-font-size:12px;
 font-weight:700;
-letter-spacing:1.5px;
-margin-bottom:12px;
-}
-
-
-
-
-.copyright{
-margin-top:14px;
-font-size:9px;
-color:#777777;
+text-decoration:none;
 }
 
 /* MOBILE RESPONSIVE */
 
 @media(max-width:480px){
-
-body{
-padding:20px 13px;
-}
+body{padding:20px 13px;}
 
 .card{
 padding:31px 20px 23px;
@@ -342,9 +293,7 @@ font-size:21px;
 letter-spacing:.7px;
 }
 
-h2{
-font-size:14px;
-}
+h2{font-size:14px;}
 
 .sub{
 font-size:11px;
@@ -355,7 +304,6 @@ margin-bottom:23px;
 min-height:55px;
 padding:14px 12px;
 font-size:12px;
-border-radius:50px;
 }
 
 .badge{
@@ -368,28 +316,18 @@ font-size:11px;
 padding:15px 12px;
 }
 
-.risk{
-font-size:9px;
-}
-
-.agency-footer h3{
-font-size:16px;
-}
-
+.risk{font-size:9px;}
 }
 
 /* ACCESSIBILITY */
 
 @media(prefers-reduced-motion:reduce){
-
 *,*::before,*::after{
 animation:none!important;
 transition:none!important;
 scroll-behavior:auto!important;
 }
-
 }
-
 </style>
 </head>
 
@@ -397,40 +335,25 @@ scroll-behavior:auto!important;
 
 <main class="card">
 
-<!-- PROFILE -->
-
 <img
-src="https://i.postimg.cc/QNmB2RKS/Yogesh-Tech-Pic.jpg"
+src="https://i.postimg.cc/SN0tv92c/Jabalpur-Bazar-101.jpg"
 class="logo"
 alt="Trade With Sanchit Profile"
 >
 
-<!-- BRAND NAME -->
-
 <h1>Jabalpur Share Bazar</h1>
 
-<h2>🔥 Daily Free Market Updates🔥</h2>
+<h2>🔥 Daily Free Market Learning 🔥</h2>
 
-<p class="sub">
-Btst • Hero Zero • Nifty50
-</p>
+<p class="sub">Nifty • Banknifty • Sensex</p>
 
-<!-- FIRST TELEGRAM BUTTON -->
-
-<a
-href="https://t.me/+UArAD-YW8klmNzM1"
-class="btn telegram-link"
->
+<a href="https://t.me/+UArAD-YW8klmNzM1" class="btn telegram-link">
 🚀 Join Free Telegram Channel
 </a>
 
-<!-- COMMUNITY -->
-
 <div class="badge">
-🇮🇳 India’s Trusted Stock Market Channel
+🇮🇳 India’s Trusted Learning Channel
 </div>
-
-<!-- FEATURES -->
 
 <ul class="points">
 <li>✔ Proper Stop Loss & Targets</li>
@@ -438,37 +361,21 @@ class="btn telegram-link"
 <li>✔ F&O Views for Study Purpose Only</li>
 </ul>
 
-<!-- SECOND TELEGRAM BUTTON -->
-
-<a
-href="https://t.me/+UArAD-YW8klmNzM1"
-class="btn telegram-link"
->
+<a href="https://t.me/+UArAD-YW8klmNzM1" class="btn telegram-link">
 🚀 Join Free Telegram Channel
 </a>
-
-<!-- DISCLAIMER -->
 
 <p class="risk">
 ⚠️ Market Investments are subject to Market risks.
 Please do your own research before investing.
 </p>
 
-<!-- MAFIA MARKETING FOOTER -->
+<footer class="ads-tag">
+🔥 Managed by
+<a href="https://t.me/+qY7iHkPjrX5hMTl" target="_blank" rel="noopener noreferrer">Burner Ads</a>
+</footer>
 
-<div class="agency-footer">
-
-<h3>BURNER ADS</h3>
-
-<a
-href="https://t.me/+Vp7TPFNT2Js4MWJh"
-target="_blank"
-rel="noopener noreferrer"
->
-</a>
-
-
-</div>
+</main>
 
 </body>
 </html>
